@@ -1,0 +1,992 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xmlns:code-available-feed="tag:code-available-feed.github.io,2026:atom-extensions">
+  <title>cs.SD strict=false code-available-feed/code-available-feed</title>
+  <id>https://code-available-feed.github.io/code-available-feed/arxiv/cs.sd/atom.xml</id>
+  <updated>2026-12-31T17:08:07Z</updated>
+  <link rel="self" type="application/atom+xml" href="https://code-available-feed.github.io/code-available-feed/arxiv/cs.sd/atom.xml" />
+  <link rel="alternate" type="text/html" href="https://github.com/code-available-feed/code-available-feed" />
+  <entry>
+    <title>[cs.SD] Bridging Sparse Arrays: Variable-Array Reconstruction for Latent Acoustic Mapping</title>
+    <author>
+      <name>Philipp J. Schmidt</name>
+    </author>
+    <author>
+      <name>Juan Azcarreta</name>
+    </author>
+    <author>
+      <name>Sohyun Im</name>
+    </author>
+    <author>
+      <name>Adrian Stępień</name>
+    </author>
+    <author>
+      <name>Çağdaş Bilen</name>
+    </author>
+    <author>
+      <name>Iran R. Roman</name>
+    </author>
+    <category term="cs.SD" scheme="http://arxiv.org/schemas/atom" />
+    <id>https://arxiv.org/abs/2612.50915v1</id>
+    <link rel="alternate" type="text/html" href="https://arxiv.org/abs/2612.50915v1" />
+    <published>2026-12-31T17:08:07Z</published>
+    <updated>2026-12-31T17:08:07Z</updated>
+    <content type="html">&lt;h3&gt;Authors:&lt;/h3&gt;
+&lt;p&gt;Philipp J. Schmidt et al.&lt;/p&gt;
+&lt;h3&gt;Abstract:&lt;/h3&gt;
+&lt;p&gt;Acoustic imaging systems typically assume fixed microphone counts and geometries, limiting their use with sparse or changing arrays. We introduce Variable-Array Reconstruction for Latent Acoustic Mapping (VAR-LAM), a geometry-conditioned extension of LAM that reconstructs a target-array cross-spectral matrix (CSM) from arbitrary subsets of observed microphones. Shared microphone--frequency encoding and residual vector quantisation create a common latent space in which missing microphone tokens are inferred before CSM reconstruction by a steering-matrix decoder. Upsampling from four observed microphones to a 32-channel Eigenmike, rather than using matched-channel reconstruction, reduces localisation error from 27.8° to 10.4° on LOCATA and from 24.3° to 13.9° on STARSS23. One arbitrary-input model remains competitive across 4--32 observed microphones and different array shapes. VAR-LAM generally reduces localisation error relative to LAM baselines, although localisation recall is lower.&lt;/p&gt;
+&lt;h3&gt;Comments:&lt;/h3&gt;
+&lt;p&gt;2027 IEEE International Conference on Acoustics, Speech, and Signal Processing (ICASSP)&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>[cs.AI] FD-ToolBench: Benchmarking Full-Duplex Voice Agents Across Live Tool Calling and Asynchronous Result Delivery</title>
+    <author>
+      <name>Yewei Zhou</name>
+    </author>
+    <author>
+      <name>Xinru Wang</name>
+    </author>
+    <author>
+      <name>Yihua Teng</name>
+    </author>
+    <author>
+      <name>Xudong Xie</name>
+    </author>
+    <author>
+      <name>Linpeng Chen</name>
+    </author>
+    <author>
+      <name>Hao Chen</name>
+    </author>
+    <author>
+      <name>Shaojun Zhang</name>
+    </author>
+    <author>
+      <name>Guoliang Fan</name>
+    </author>
+    <author>
+      <name>Bin Zhang</name>
+    </author>
+    <author>
+      <name>Zhiwei Xu</name>
+    </author>
+    <author>
+      <name>Pengjie Ren</name>
+    </author>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom" />
+    <id>https://arxiv.org/abs/2612.50110v1</id>
+    <link rel="alternate" type="text/html" href="https://arxiv.org/abs/2612.50110v1" />
+    <published>2026-12-31T09:19:10Z</published>
+    <updated>2026-12-31T09:19:10Z</updated>
+    <content type="html">&lt;h3&gt;Authors:&lt;/h3&gt;
+&lt;p&gt;Yewei Zhou et al.&lt;/p&gt;
+&lt;h3&gt;Abstract:&lt;/h3&gt;
+&lt;p&gt;Recent advances in speech models have enabled full-duplex voice agents to use external tools during ongoing conversations. As the dialogue continues, agents must make real-time decisions throughout the full lifecycle of tool calling and result delivery. However, existing benchmarks largely evaluate individual aspects of this process. To address this gap, we introduce the Full-Duplex Tool Bench (FD-ToolBench), a unified benchmark comprising 1,420 real-time dialogue scenarios. It covers seven core decisions across live tool calling and asynchronous result delivery. Our evaluation framework jointly assesses task correctness and interaction timing at each stage. Experiments with eleven commercial and open-source agents reveal substantial capability gaps between the two stages and distinct failure patterns across agent architectures. These findings highlight the importance of evaluating full-duplex voice agents throughout the entire interaction process. The benchmark and evaluation code are publicly available at https://github.com/RoyZYWei/FD-ToolBench.&lt;/p&gt;
+&lt;h3&gt;Comments:&lt;/h3&gt;
+&lt;p&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>[cs.RO] Who Gets to Interrupt? A Measured-Latency Diagnostic Study of Simulated Audio-Visual Manipulation</title>
+    <author>
+      <name>Shengzhe Fan</name>
+    </author>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom" />
+    <id>https://arxiv.org/abs/2612.49881v1</id>
+    <link rel="alternate" type="text/html" href="https://arxiv.org/abs/2612.49881v1" />
+    <published>2026-12-31T06:22:52Z</published>
+    <updated>2026-12-31T06:22:52Z</updated>
+    <content type="html">&lt;h3&gt;Authors:&lt;/h3&gt;
+&lt;p&gt;Shengzhe Fan&lt;/p&gt;
+&lt;h3&gt;Abstract:&lt;/h3&gt;
+&lt;p&gt;When a moving robot arm hears a nearby person speak or clap, inference latency consumes physical execution time under the prior command. Under this deadline pressure, native audio-visual policies and modular speech-separation cascades fail in opposite regimes rather than producing a clean winner. We introduce MidMotion, a simulated 50 Hz ManiSkill3 diagnostic harness and technical report that charges measured synchronous GPU latency directly to command availability. On a one-shot blind suite of 108 paired episodes across four held-out synthetic voices, a pretrained-specialist modular separation-with-fallback cascade (MOD-SEP-FB, train-split calibration only) reaches 92/108 (85.19%) strict success vs. 76/108 (70.37%) for a frozen native policy trained on non-overlapping audio (GRPO-V4), a confirmatory +14.81 pp gain (95% paired t-CI [+5.12, +24.51] pp, Holm p=0.0092). Yet closer diagnostics bound both paradigms: over unseparated MOD-CAS (88/108), separation-with-fallback adds a non-significant +3.70 pp (p=0.3482), and native policies lead single-speaker episodes (51-53/54 vs. 48/54). Offline counterfactual anchor-swap probes under small-scale fine-tuning stall at 19.4-33.3% exact pair accuracy despite 79.2-87.5% clean controls (registered INTERMEDIATE). On zero-retuning recorded human audio (Suite 3A, carrying a GPU-1 canary-halt deviation), modular separation leads hybrid cocktail switches (14/18 vs. 5/18) and avoids cough false pauses (0/3 vs. 2/3), whereas on composed real claps the modular heuristic detector fires on 0/9 episodes while native policies pause early and reach 8/9-9/9 (left ambiguous against generic impulsive braking by the cough false pauses). All closed-loop trials are simulated with single-seed frozen checkpoints and four held-out synthetic speakers in Suites 1-2 and hybrid Suite 3A operator speech.&lt;/p&gt;
+&lt;h3&gt;Comments:&lt;/h3&gt;
+&lt;p&gt;32 pages, 7 figures, 13 tables. Code and verification scripts: https://github.com/fanshengzhe97/midmotion&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>[eess.AS] How Much of the Teacher Survives? Student Capacity and Transfer Data in Distilling Anti-Spoofing Capability from XLS-R</title>
+    <author>
+      <name>Jaskirat Sudan</name>
+    </author>
+    <author>
+      <name>Surya Subramani</name>
+    </author>
+    <author>
+      <name>Hafiz Malik</name>
+    </author>
+    <category term="eess.AS" scheme="http://arxiv.org/schemas/atom" />
+    <id>https://arxiv.org/abs/2612.49651v1</id>
+    <link rel="alternate" type="text/html" href="https://arxiv.org/abs/2612.49651v1" />
+    <published>2026-12-31T03:02:44Z</published>
+    <updated>2026-12-31T03:02:44Z</updated>
+    <content type="html">&lt;h3&gt;Authors:&lt;/h3&gt;
+&lt;p&gt;Jaskirat Sudan et al.&lt;/p&gt;
+&lt;h3&gt;Abstract:&lt;/h3&gt;
+&lt;p&gt;Large self-supervised speech models learn general-purpose representations that, although never trained on spoofed audio, support strong audio deepfake detection. It remains unclear how much of this anti-spoofing capability can be distilled into substantially smaller models. We study this question through task-agnostic representational knowledge distillation from a frozen XLS-R 1B teacher into five controlled XLS-R-style students of 25M to 315M parameters, varying the amount of unique transfer speech from 50 to 978 h under a fixed teacher-supervision budget. Measured as the EER gap to the teacher under an identical frozen linear probe on five anti-spoofing benchmarks, student capacity dominates: the mean gap shrinks from 4.6 to 2.1 percentage points between 47M and 315M parameters under this budget, while twentyfold more unique speech changes it by at most 1.2 points. The residual gap is benchmark-dependent: the largest student comes within about half a point of the teacher on ASVspoof 2019 LA and matches it on In-the-Wild, but remains 3 to 6 points behind on ASVspoof 2021 DF and ASVspoof 5, the two benchmarks on which its representations of spoofed audio are least faithful to the teacher.&lt;/p&gt;
+&lt;h3&gt;Comments:&lt;/h3&gt;
+&lt;p&gt;9 pages, 4 figures. Accepted at the SIGNAL Workshop, WACV 2027&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>[cs.CL] Serbian Parliament 2013-2022: 2,150.7 Hours of Speech with the Time of Every Word and Every Letter</title>
+    <author>
+      <name>Dejan Čugalj</name>
+    </author>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom" />
+    <id>https://arxiv.org/abs/2612.49429v1</id>
+    <link rel="alternate" type="text/html" href="https://arxiv.org/abs/2612.49429v1" />
+    <published>2026-12-30T22:30:42Z</published>
+    <updated>2026-12-30T22:30:42Z</updated>
+    <content type="html">&lt;h3&gt;Authors:&lt;/h3&gt;
+&lt;p&gt;Dejan Čugalj&lt;/p&gt;
+&lt;h3&gt;Abstract:&lt;/h3&gt;
+&lt;p&gt;We present a set of 2,150.7 hours of Serbian parliamentary speech in 457,865 pieces, made from 419 sitting days of the National Assembly of the Republic of Serbia between 2013-08-30 and 2022-12-26. The set holds only days that are not in the Serbian ParlaSpeech corpus and keeps its columns, so the two can be used together. The text is the official stenographic record, or the text of ParlaMint for days whose record is not on the site of the Assembly. Text and sound are paired by the date of the sitting and aligned with the CAWN Etalon Aligner (ECA), which uses no trained model and no GPU; every word and every letter has a start and an end. A whole day is laid on its sound first, and a day goes on only if at least 95% of its words outside voting find a place. We describe what was left out and why: 283.2 hours, of which the largest part is the speech of the chair, whose formulaic sentences in the record often differ from what was said. We report the checks that were run on the published set, the corrections of speaker data, and the limits of the set.&lt;/p&gt;
+&lt;h3&gt;Comments:&lt;/h3&gt;
+&lt;p&gt;6 pages, 7 figures, 8 tables. Also on Zenodo: https://doi.org/10.5281/zenodo.25811902. Dataset: https://huggingface.co/datasets/datatab/serbian-parliament-2013-2022-aligned&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>[cs.SD] Robust Streaming ASR with Decoupled Separation and Recognition</title>
+    <author>
+      <name>Yufeng Yang</name>
+    </author>
+    <author>
+      <name>Cheng Yu</name>
+    </author>
+    <author>
+      <name>Vahid Ahmadi Kalkhorani</name>
+    </author>
+    <author>
+      <name>DeLiang Wang</name>
+    </author>
+    <category term="cs.SD" scheme="http://arxiv.org/schemas/atom" />
+    <id>https://arxiv.org/abs/2612.49410v1</id>
+    <link rel="alternate" type="text/html" href="https://arxiv.org/abs/2612.49410v1" />
+    <published>2026-12-30T22:11:04Z</published>
+    <updated>2026-12-30T22:11:04Z</updated>
+    <content type="html">&lt;h3&gt;Authors:&lt;/h3&gt;
+&lt;p&gt;Yufeng Yang et al.&lt;/p&gt;
+&lt;h3&gt;Abstract:&lt;/h3&gt;
+&lt;p&gt;Real-time speech transcription that is robust to background noise, room reverberation, and interfering speakers is critical for many real-world automatic speech recognition (ASR) applications. To address these interferences, multi-condition training (MCT) is commonly employed for training an ASR model, but it requires large-scale training data and degrades recognition performance on clean speech. In this work, we propose a decoupled framework that leverages an online speech separation frontend, and a streaming ASR backend trained only on clean speech, for robust streaming ASR. We benchmark the proposed approach on LibriSpeech, CHiME-4, and LibriCSS datasets, and demonstrate that the decoupled framework consistently outperforms the MCT-based baselines for streaming ASR. Our approach is also shown to generalize to large pre-trained speech models, offering a modular approach for robust streaming ASR that avoids task-specific re-training and MCT.&lt;/p&gt;
+&lt;h3&gt;Comments:&lt;/h3&gt;
+&lt;p&gt;Interspeech 2026&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>[cs.SD] code-vad: Explainable Pure-Code Streaming Voice Activity Detection in 18 KiB of C99</title>
+    <author>
+      <name>Jiasheng Zhuang</name>
+    </author>
+    <author>
+      <name>Yuan-Hang Zhang</name>
+    </author>
+    <author>
+      <name>Xinghan Chen</name>
+    </author>
+    <category term="cs.SD" scheme="http://arxiv.org/schemas/atom" />
+    <id>https://arxiv.org/abs/2612.49265v1</id>
+    <link rel="alternate" type="text/html" href="https://arxiv.org/abs/2612.49265v1" />
+    <published>2026-12-30T19:44:30Z</published>
+    <updated>2026-12-30T19:44:30Z</updated>
+    <content type="html">&lt;h3&gt;Authors:&lt;/h3&gt;
+&lt;p&gt;Jiasheng Zhuang et al.&lt;/p&gt;
+&lt;h3&gt;Abstract:&lt;/h3&gt;
+&lt;p&gt;Modern streaming voice activity detectors (VADs) rely on opaque neural networks and external runtimes, making decisions hard to audit or explain. We present code-vad, a pure-code, fully inspectable 16 kHz streaming conversational VAD achieving state-of-the-art competitive accuracy at under 1% of Silero v5&amp;#x27;s ONNX weight size--and using that readability to explain how streaming VAD works. In 1,532 lines of standalone C99 with no neural network, runtime, or per-frame heap allocation, the stripped library is 17.9 KiB (18.3 kB)--0.79% of Silero v5&amp;#x27;s 2.22 MiB ONNX weights (0.05% deployed), 17.1x smaller than TEN VAD&amp;#x27;s core library (90.3x deployed), and 2.8x smaller than WebRTC VAD--running causally on 10 ms frames at 0.00125 pure-C RTF (801x real-time on one core). All learned state reduces to 857 closed-form Gaussian parameters (772 INT8 + 85 FP32 entries with 51 scales; 1.29 KiB, 0.06% of Silero v5&amp;#x27;s weights): a 13-class regularized QDA scorer in an 8D Fisher subspace with whitened pitch-motion, 8-harmonic phase-vocoder, and minimum-statistics noise cues in a two-state HMM. On the frozen dev split (vs. untuned baselines, with disclosed dev selection exposure; sealed holdout pending), code-vad reaches 0.0777 FA@5% miss--far below TEN VAD (0.2508) and WebRTC modes 1/2 (0.5624/0.4991 fixed-point FA)--competitive with Silero v5 on FA@5% (0.0887) and ROC-AUC (0.9764 vs. 0.9684), while cutting FA@1% over 2x (0.2407 vs. 0.5127), singing FA@5% 2.7x (0.0812 vs. 0.2210), and onset/offset lags (70/60 vs. 90/100 ms). With 2,244-clip external ablations, we explain streaming VAD via acoustic invariances, fast/slow timescale decoupling, and multi-modal geometry (13 spherical Gaussians recover 72.5% of the LDA-to-QDA gain), causally debug a clean-voice failure (15.3% to 100.0%), and pinpoint where neural models still lead (real-world AUC 0.850 vs. 0.902; babble 0.724 vs. 0.779).&lt;/p&gt;
+&lt;h3&gt;Comments:&lt;/h3&gt;
+&lt;p&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>[cs.CL] Listen Deep, Speak Fast: Folding Looped Language Models for Full-Duplex Spoken Dialogue</title>
+    <author>
+      <name>Shuxin Zhuang</name>
+    </author>
+    <author>
+      <name>Wenpeng Zhang</name>
+    </author>
+    <author>
+      <name>Changyi Ma</name>
+    </author>
+    <author>
+      <name>Runsheng Yu</name>
+    </author>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom" />
+    <id>https://arxiv.org/abs/2612.48807v1</id>
+    <link rel="alternate" type="text/html" href="https://arxiv.org/abs/2612.48807v1" />
+    <published>2026-12-30T16:37:10Z</published>
+    <updated>2026-12-30T16:37:10Z</updated>
+    <content type="html">&lt;h3&gt;Authors:&lt;/h3&gt;
+&lt;p&gt;Shuxin Zhuang et al.&lt;/p&gt;
+&lt;h3&gt;Abstract:&lt;/h3&gt;
+&lt;p&gt;Full-duplex spoken dialogue models enable natural, real-time interaction but still struggle with complex reasoning tasks. Looped language models offer a promising way to deepen latent reasoning through repeated computation over shared layers. However, applying them to real-time spoken dialogue introduces substantial latency. We observe that the latency cost of additional loops is asymmetric between listening and speaking. While incoming audio embeddings can be processed in parallel within each chunk, autoregressive decoding incurs the cost of every loop for each generated token. Yet simply reducing loop depth during speaking leads to a severe loss of reasoning accuracy. Motivated by this observation, we propose DuplexLoop, an asymmetric loop folding framework that preserves deep iterative reasoning during listening while accelerating autoregressive decoding. DuplexLoop introduces Fold-LoRA to compress multi-loop computation into fewer speaking passes while reusing deep audio key-value states, and fused replay to restore full-depth dialogue history across turns. Across 1.4B and 2.6B backbones, single-loop and two-loop folding accelerate per-token decoding by approximately $4\times$ and $2\times$, respectively, while maintaining turn-taking behavior close to that of native four-loop inference. Single-loop folding more than halves the chunk-arrival time to first audio and keeps in-domain reasoning accuracy within 4.4 percentage points of native four-loop inference, whereas two-loop folding narrows this gap to within 0.4 percentage points. Under tight latency budgets, single-loop folding even outperforms four-loop inference on Spoken GSM8K.&lt;/p&gt;
+&lt;h3&gt;Comments:&lt;/h3&gt;
+&lt;p&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>[cs.SD] sori-metrics: dependency-free Rust implementations of the 2f model, ViSQOL v3 (audio mode) and Total NMR for objective music quality assessment</title>
+    <author>
+      <name>Heejin Park</name>
+    </author>
+    <category term="cs.SD" scheme="http://arxiv.org/schemas/atom" />
+    <id>https://arxiv.org/abs/2612.50561v1</id>
+    <link rel="alternate" type="text/html" href="https://arxiv.org/abs/2612.50561v1" />
+    <published>2026-12-30T14:40:12Z</published>
+    <updated>2026-12-30T14:40:12Z</updated>
+    <content type="html">&lt;h3&gt;Authors:&lt;/h3&gt;
+&lt;p&gt;Heejin Park&lt;/p&gt;
+&lt;h3&gt;Abstract:&lt;/h3&gt;
+&lt;p&gt;Objective audio quality metrics sit inside the development loop of audio codecs, where every change is scored on a test set and paired differences of a few tenths of a point decide what is kept. Their reference implementations are Python or C++ tools that run as separate programs. We present sori-metrics, a Rust library with no dependencies and no unsafe code that computes three such metrics for music: the 2f model, which predicts a MUSHRA score from two model output variables of the ITU-R BS.1387 (PEAQ) ear model; a ViSQOL v3 audio-mode compatible MOS-LQO; and the BS.1387 noise-to-mask ratio Total NMR. It also provides the BSS Eval v4 image criteria and SI-SDR. The implementations were written from the published descriptions; choices the texts leave open were fixed by comparing outputs, not code, with the reference tools. On 23 public music items, 2f agrees with seabass-2f to a median of 0.011 MUSHRA points on 92 MP3 pairs (64-128 kbit/s) and 0.007 on 368 MP3, AAC and Opus pairs. ViSQOL agrees with visqol-python to a median of 0.0054 MOS on the same 368 pairs (Pearson 0.99983) and with Google&amp;#x27;s official C++ program to 0.0054 on 184 pairs (largest 0.053); visqol-python matches that program to within 0.005, and seven paired codec comparisons reach the same conclusions as with visqol-python. Against GstPEAQ on 152 pairs, Total NMR agrees to a median of 0.003 dB (largest 0.014 dB) and 2f to 0.003 MUSHRA points. Inputs are read in 10-second pieces, so a 3.5-minute stereo pair is scored in 18 MiB (2f) and 53 MiB (ViSQOL), and the library compiles to WebAssembly. A 3-minute pair takes 2.7 s (2f) and 7.9 s (ViSQOL) on one core.&lt;/p&gt;
+&lt;h3&gt;Comments:&lt;/h3&gt;
+&lt;p&gt;9 pages, 1 figure, 3 tables. Software: https://github.com/p14jeffwest/sori-metrics&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>[quant-ph] MFAD: model-factory machine sounds for anomaly detection and identification under day-to-day drift</title>
+    <author>
+      <name>Takao Tomono</name>
+    </author>
+    <author>
+      <name>Kazuya Tsujimura</name>
+    </author>
+    <author>
+      <name>Hideori Tanaka</name>
+    </author>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom" />
+    <id>https://arxiv.org/abs/2612.49166v1</id>
+    <link rel="alternate" type="text/html" href="https://arxiv.org/abs/2612.49166v1" />
+    <published>2026-12-30T14:27:16Z</published>
+    <updated>2026-12-30T14:27:16Z</updated>
+    <content type="html">&lt;h3&gt;Authors:&lt;/h3&gt;
+&lt;p&gt;Takao Tomono et al.&lt;/p&gt;
+&lt;h3&gt;Abstract:&lt;/h3&gt;
+&lt;p&gt;Unsupervised acoustic anomaly detection is usually benchmarked on single machines recorded under conditions that may differ between normal and anomalous data. We present MFAD, a dataset of a model factory line with four devices -- a conveyor, a vacuum evaporator and two spray units -- in a soundproof room, recorded simultaneously by three directional microphones and a four-channel 360-degree microphone. MFAD contains 2730 files (390 takes per channel, 29 GB) covering normal operation, one anomalous device running alone, one anomalous device running with the others, and two simultaneous anomalies (13 pairs), for eight anomaly types, with per-file metadata and recording dates. Comparing normal recordings of the same device made on the same day and five to seven weeks apart, we find that machine tones shift by a median of about 1-4 dB and by up to 11 dB between days, against 0.1-0.8 dB within a day. We therefore provide a benchmark in which normal and anomalous recordings are at most one day apart, together with a drift control of normal recordings made weeks later. With autoregressive features, one-class SVMs reach frame-level ROC-AUCs of 0.74-0.89 on the directional microphones; a quantum fidelity kernel with the standard ZZ feature map is never significantly better than the RBF kernel. Conveyor speed faults are detected on every channel and belt-tension faults on one, but spray-nozzle faults are not, while the same detectors flag 80-95% of the windows of a normal spray-unit recording made five weeks later. Replacing the AR features by MFCCs raises the AUCs to 0.79-0.94 but makes the detectors flag that later-day normal recording on all seven channels, so feature choice trades detection against day sensitivity. For anomalies with all devices running, which were recorded on other days, we give cross-day reference results.&lt;/p&gt;
+&lt;h3&gt;Comments:&lt;/h3&gt;
+&lt;p&gt;12 pages, 6 figures. Submitted to PRX Intelligence. Dataset: https://doi.org/10.5281/zenodo.25626424 ; code: https://github.com/q-tomono-lab/MFAD&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>[eess.AS] GroovaMusic: An End-to-End Music Generation Agent Built Around a Stable Autoregressive Text-to-Music Model with Continuous Representations</title>
+    <author>
+      <name>Zhiyu Cui</name>
+    </author>
+    <author>
+      <name>Guobin Ma</name>
+    </author>
+    <author>
+      <name>Yiyuan Peng</name>
+    </author>
+    <author>
+      <name>Ruian Tie</name>
+    </author>
+    <author>
+      <name>Lifang Wang</name>
+    </author>
+    <author>
+      <name>Xinda Wu</name>
+    </author>
+    <author>
+      <name>Haoyu Wang</name>
+    </author>
+    <author>
+      <name>Fangqing Teng</name>
+    </author>
+    <author>
+      <name>Huan Wang</name>
+    </author>
+    <author>
+      <name>Guochen Yu</name>
+    </author>
+    <author>
+      <name>Yuan Zhou</name>
+    </author>
+    <author>
+      <name>Jinjie Gu</name>
+    </author>
+    <author>
+      <name>Wei Cai</name>
+    </author>
+    <author>
+      <name>Xie Chen</name>
+    </author>
+    <author>
+      <name>Shuai Wang</name>
+    </author>
+    <author>
+      <name>Lei Xie</name>
+    </author>
+    <author>
+      <name>Pengcheng Zhu</name>
+    </author>
+    <category term="eess.AS" scheme="http://arxiv.org/schemas/atom" />
+    <id>https://arxiv.org/abs/2612.48515v1</id>
+    <link rel="alternate" type="text/html" href="https://arxiv.org/abs/2612.48515v1" />
+    <published>2026-12-30T14:18:34Z</published>
+    <updated>2026-12-30T14:18:34Z</updated>
+    <content type="html">&lt;h3&gt;Authors:&lt;/h3&gt;
+&lt;p&gt;Zhiyu Cui et al.&lt;/p&gt;
+&lt;h3&gt;Abstract:&lt;/h3&gt;
+&lt;p&gt;In this report, we introduce GroovaMusic, an end-to-end music generation agent comprising two components: Composer and Producer. Composer, an automated inference harness, converts multimodal user requests into model-specific style prompts and structured lyrics, and optionally generates, verifies, and corrects ABC scores for melodic refinement. Producer is an autoregressive text-to-music model that uses continuous music representations to avoid quantization-induced loss of fine-grained acoustic details. Autoregression can promote long-term musical coherence and naturally support streaming inference, potentially reducing time to first audio. However, predicting continuous representations autoregressively can lead to error accumulation, progressively degrading generation quality and even causing collapse in the latter half of a piece. This issue is particularly acute in music generation, as models must capture complex acoustic structures and long-range dependencies across multiple timescales. To address this challenge, we combine a semantically rich music representation, supervision and perturbation techniques during pre-training, ABC-based chain-of-thought reasoning, and multiple rounds of reinforcement learning. Experiments demonstrate that these strategies improve optimization stability and mitigate generation collapse. GroovaMusic also achieves strong performance on several objective metrics and receives favorable subjective ratings from our in-house experts.&lt;/p&gt;
+&lt;h3&gt;Comments:&lt;/h3&gt;
+&lt;p&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>[cs.SD] Prefix-Conditioned Acoustic Shortlist Reranking for Speculative ASR</title>
+    <author>
+      <name>Yifan Li</name>
+    </author>
+    <author>
+      <name>Qiang Li</name>
+    </author>
+    <author>
+      <name>Jianguo Wei</name>
+    </author>
+    <author>
+      <name>Wenhuan Lu</name>
+    </author>
+    <author>
+      <name>Xianghu Yue</name>
+    </author>
+    <category term="cs.SD" scheme="http://arxiv.org/schemas/atom" />
+    <id>https://arxiv.org/abs/2612.48071v1</id>
+    <link rel="alternate" type="text/html" href="https://arxiv.org/abs/2612.48071v1" />
+    <published>2026-12-30T09:21:44Z</published>
+    <updated>2026-12-30T09:21:44Z</updated>
+    <content type="html">&lt;h3&gt;Authors:&lt;/h3&gt;
+&lt;p&gt;Yifan Li et al.&lt;/p&gt;
+&lt;h3&gt;Abstract:&lt;/h3&gt;
+&lt;p&gt;In prefix-conditioned CTC (CTC-Cond) speculative ASR, right after a target correction, base CTC-Cond&amp;#x27;s next-round position-1 hit rate drops below 60%, discarding entire blocks. We pair rolling CTC-Cond dynamic top-64 acoustic shortlists with a 3.32M-param token-history reranker in CUDA Graphs. On TEST_MEETING 2k, paired audits show our reranker lifts post-correction position-1 accuracy by +16.5 to +20.1 pp (&amp;gt;90% of net fixes), and position-1-only reranking retains 92.2% of net time savings. On adapted AliMeeting/ASCEND, reranking gains +0.28 pp (0.969x) with confidence/position features alone (C=0), vs. +6.86/+7.44 pp (1.064x/1.076x) for C=1/4. On held-out test sets (B=8), same-checkpoint ON vs. OFF gives 1.092x (+0.004 pp CER; DEV+test 1.086x, 3.698x vs. AR) on WenetSpeech and 1.082x (-0.18 pp MER; DEV+test 1.081x, 2.695x vs. AR) on AliMeeting/ASCEND, with no consistent speedup on English BPE (0.973x-1.010x).&lt;/p&gt;
+&lt;h3&gt;Comments:&lt;/h3&gt;
+&lt;p&gt;5 pages, 3 figures, 3 tables&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>[cs.SD] VocAxis: A Vocoder Axis for Speech Deepfake Detection Using Whitened Representations from Frozen Self-Supervised Encoders</title>
+    <author>
+      <name>Ruikang Zhan</name>
+    </author>
+    <author>
+      <name>Yuanjun Zhao</name>
+    </author>
+    <author>
+      <name>Pengcheng Gong</name>
+    </author>
+    <author>
+      <name>Yuntao Wu</name>
+    </author>
+    <category term="cs.SD" scheme="http://arxiv.org/schemas/atom" />
+    <id>https://arxiv.org/abs/2612.47688v1</id>
+    <link rel="alternate" type="text/html" href="https://arxiv.org/abs/2612.47688v1" />
+    <published>2026-12-30T03:48:55Z</published>
+    <updated>2026-12-30T03:48:55Z</updated>
+    <content type="html">&lt;h3&gt;Authors:&lt;/h3&gt;
+&lt;p&gt;Ruikang Zhan et al.&lt;/p&gt;
+&lt;h3&gt;Abstract:&lt;/h3&gt;
+&lt;p&gt;Speech deepfake detectors trained on a limited range of spoofing attacks often generalize poorly to unseen corpora, because speaker, content, and channel variations dominate raw self-supervised learning (SSL) representations. To address this problem, this paper proposes VocAxis, a lightweight detection framework built on a frozen SSL encoder that isolates neural vocoding cues in a whitened representation space. Specifically, we first whiten the layerwise representations using bona fide reference utterances from four corpora to equalize normal speech variability. At each layer, we then estimate a vocoder axis as the dominant direction of the paired differences between whitened reference utterances and their copies resynthesized by two neural vocoders, without using existing spoofing datasets or target-domain labels. Based on these fixed axes, we derive a training-free axis score (zero trainable parameters) by averaging standardized axial projections across layers, and formulate VocAxis as a linear classifier (24,601 trainable parameters for XLS-R 300M) combining weighted axial projections with a single learned direction in the orthogonal residual subspace. Experimental results across seven out-of-domain test sets demonstrate that the training-free score alone achieves a mean equal error rate (EER) of 10.50%, surpassing the best of seven released ASVspoof 2019 LA systems (13.36%). VocAxis further lowers the mean EER to 7.95%, versus 13.99%-15.31% for three detectors fine-tuned on the same data, and retains 8.96% under leave-one-corpus-out evaluation. Finally, channel analysis confirms that narrowband transmission and lossy compression shift bona fide speech along the vocoder axes, and that RawBoost mitigates the resulting false alarms without updating the encoder.&lt;/p&gt;
+&lt;h3&gt;Comments:&lt;/h3&gt;
+&lt;p&gt;19 pages (13 pages main paper + 6 pages supplementary material), 6 figures. Inference code and weights: https://github.com/ZeitReisendeKairot/VocAxis_public&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>[cs.CV] EvSpeech: Learning to Reconstruct Speech with an Event Camera</title>
+    <author>
+      <name>Yianni Karabatis</name>
+    </author>
+    <author>
+      <name>Levi Burner</name>
+    </author>
+    <author>
+      <name>Eadom Dessalene</name>
+    </author>
+    <author>
+      <name>Matthew Nolan</name>
+    </author>
+    <author>
+      <name>Christopher A. Metzler</name>
+    </author>
+    <author>
+      <name>Cornelia Fermüller</name>
+    </author>
+    <author>
+      <name>Ramani Duraiswami</name>
+    </author>
+    <author>
+      <name>Yiannis Aloimonos</name>
+    </author>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom" />
+    <id>https://arxiv.org/abs/2612.47419v1</id>
+    <link rel="alternate" type="text/html" href="https://arxiv.org/abs/2612.47419v1" />
+    <published>2026-12-29T22:21:24Z</published>
+    <updated>2026-12-29T22:21:24Z</updated>
+    <content type="html">&lt;h3&gt;Authors:&lt;/h3&gt;
+&lt;p&gt;Yianni Karabatis et al.&lt;/p&gt;
+&lt;h3&gt;Abstract:&lt;/h3&gt;
+&lt;p&gt;This work introduces the first event-based visual microphone method trained on real-world data. Specifically, an event camera observes defocused laser speckle reflected from a chip bag placed near a loudspeaker, and a network maps the event stream to a log-mel spectrogram. Prior work relies on hand-derived models or simulation-based training, which cannot capture the idiosyncratic responses of real-world objects to sound. We overcome this challenge by training on microsecond-synchronized events and audio. Compared to prior work, our method&amp;#x27;s performance significantly exceeds SOTA methods qualitatively and quantitatively. This is because training accounts for an object&amp;#x27;s real-world frequency response, allowing the network to learn priors useful at inference. Audio samples are available online. Our results demonstrate a clear advantage to using experimental data in the visual microphone problem.&lt;/p&gt;
+&lt;h3&gt;Comments:&lt;/h3&gt;
+&lt;p&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>[cs.SD] Flow-Based Target Speaker Extraction with Positive and Negative Enrollments</title>
+    <author>
+      <name>GaRam Lee</name>
+    </author>
+    <author>
+      <name>Jiseong Woo</name>
+    </author>
+    <author>
+      <name>Jaehyun Ahn</name>
+    </author>
+    <author>
+      <name>Heeseung Kim</name>
+    </author>
+    <category term="cs.SD" scheme="http://arxiv.org/schemas/atom" />
+    <id>https://arxiv.org/abs/2612.45974v1</id>
+    <link rel="alternate" type="text/html" href="https://arxiv.org/abs/2612.45974v1" />
+    <published>2026-12-29T05:43:28Z</published>
+    <updated>2026-12-29T05:43:28Z</updated>
+    <content type="html">&lt;h3&gt;Authors:&lt;/h3&gt;
+&lt;p&gt;GaRam Lee et al.&lt;/p&gt;
+&lt;h3&gt;Abstract:&lt;/h3&gt;
+&lt;p&gt;Target speaker extraction (TSE) typically assumes a clean target-only enrollment, which is difficult to obtain in noisy multi-speaker environments. Recent work uses Positive and Negative (PN) Enrollments that differ in whether the target speaker is present, but has focused on discriminative approaches. Generative approaches have recently shown strong performance in conventional TSE, yet remain unexplored in this setting. We propose the first flow-based TSE framework for PN Enrollments that performs one-step inference using an estimated mixing ratio (MR). We introduce MR-Jitter for robustness to MR estimation errors, Dual Data-Space Optimization (DualDSO) for endpoint and trajectory supervision, and Distribution-Skewed Speaker Sampling (DSSS) to increase repeated speaker exposure while preserving speaker diversity. Across four mixture/enrollment conditions, our framework improves SI-SNRi by 2.32 to 2.41 dB over the P/N baseline, with consistent gains in STOI and DNSMOS.&lt;/p&gt;
+&lt;h3&gt;Comments:&lt;/h3&gt;
+&lt;p&gt;5 pages. Submitted to ICASSP 2027. Audio samples: https://flow-pntse.github.io/&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>[cs.SD] TideSVC: Disentangled Bilingual Singing Voice Conversion with Pitch-Aware Interaction and Unified Streaming</title>
+    <author>
+      <name>Yingzhe Ma</name>
+    </author>
+    <author>
+      <name>Yuzhe Liang</name>
+    </author>
+    <author>
+      <name>Qixi Zheng</name>
+    </author>
+    <author>
+      <name>Haina Zhu</name>
+    </author>
+    <author>
+      <name>Kangwen Zhou</name>
+    </author>
+    <author>
+      <name>Jianwei Yu</name>
+    </author>
+    <author>
+      <name>Xie Chen</name>
+    </author>
+    <category term="cs.SD" scheme="http://arxiv.org/schemas/atom" />
+    <id>https://arxiv.org/abs/2612.45736v1</id>
+    <link rel="alternate" type="text/html" href="https://arxiv.org/abs/2612.45736v1" />
+    <published>2026-12-29T01:15:30Z</published>
+    <updated>2026-12-29T01:15:30Z</updated>
+    <content type="html">&lt;h3&gt;Authors:&lt;/h3&gt;
+&lt;p&gt;Yingzhe Ma et al.&lt;/p&gt;
+&lt;h3&gt;Abstract:&lt;/h3&gt;
+&lt;p&gt;Bilingual singing voice conversion (SVC) must disentangle phonetic content, melody, and speaker identity under extreme vocal prosody. However, semantic-led representations lose acoustic continuity across pitch-shifted sustained vowels, full-residual audio codecs leak source timbre within local segments, and diffusion-based SVC models typically rely on full-utterance context rather than unified streaming. We present TideSVC, a single-checkpoint Mandarin-English SVC model supporting both offline synthesis and bounded-context streaming. Guided by codec subspace probing, TideSVC restricts source inputs to content codebooks with multilingual phonetic and identity supervision, and introduces Relative Pitch-Aware Neighborhood Interaction to preserve cross-pitch continuity under a shared offline-streaming window mask. Reference-relative alignment and deterministic denoiser weight fusion further balance identity, pitch accuracy, and naturalness at zero inference cost. Across bilingual benchmarks, cross-register and pitch-shift stress audits, and a 16-listener blind study, TideSVC achieves top objective similarity and pitch fidelity, cuts local timbre leakage, and ranks first in human naturalness, while its streaming mode reaches 0.035 RTF, 10.1 ms compute TTFB, and 0.68 GiB VRAM on RTX 4090. Code: https://github.com/ABLingss/TideSvc; demos: https://ablingss.github.io/TideSvc-Demo/.&lt;/p&gt;
+&lt;h3&gt;Comments:&lt;/h3&gt;
+&lt;p&gt;15 pages (8 pages main text + references and appendix). Code: https://github.com/ABLingss/TideSvc; Demo: https://ablingss.github.io/TideSvc-Demo/&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>[cs.SD] OMNIVIA Technical Report</title>
+    <author>
+      <name>Maxim Smolyakov</name>
+    </author>
+    <author>
+      <name>Maxim Metalnikov</name>
+    </author>
+    <author>
+      <name>Artemiy Tarazanov</name>
+    </author>
+    <author>
+      <name>Ilya Borovik</name>
+    </author>
+    <author>
+      <name>Ruslan Kalimullin</name>
+    </author>
+    <author>
+      <name>Dmitry Vasiliev</name>
+    </author>
+    <author>
+      <name>Yulia Korovina</name>
+    </author>
+    <author>
+      <name>Danilo Malbashich</name>
+    </author>
+    <author>
+      <name>Vitalii Farkhitdinov</name>
+    </author>
+    <author>
+      <name>Vyacheslav Ivinsky</name>
+    </author>
+    <author>
+      <name>Victoria Volf</name>
+    </author>
+    <author>
+      <name>Nikolay Makhalin</name>
+    </author>
+    <author>
+      <name>Anna Kostikova</name>
+    </author>
+    <author>
+      <name>Anastasia Mordasheva</name>
+    </author>
+    <author>
+      <name>Sophia Sadekova</name>
+    </author>
+    <author>
+      <name>Mikhail Barg</name>
+    </author>
+    <author>
+      <name>Aleksei Kondrashin</name>
+    </author>
+    <author>
+      <name>Aleksandra Smolenkova</name>
+    </author>
+    <author>
+      <name>Aleksei Minin</name>
+    </author>
+    <author>
+      <name>Alexander Kapitanov</name>
+    </author>
+    <category term="cs.SD" scheme="http://arxiv.org/schemas/atom" />
+    <id>https://arxiv.org/abs/2612.45296v1</id>
+    <link rel="alternate" type="text/html" href="https://arxiv.org/abs/2612.45296v1" />
+    <published>2026-12-28T18:17:57Z</published>
+    <updated>2026-12-28T18:17:57Z</updated>
+    <content type="html">&lt;h3&gt;Authors:&lt;/h3&gt;
+&lt;p&gt;Maxim Smolyakov et al.&lt;/p&gt;
+&lt;h3&gt;Abstract:&lt;/h3&gt;
+&lt;p&gt;We present OMNIVIA, the first open-source Russian omni-modal system for real-time full-duplex dialogue. The system is built on a tandem architecture combining an external language model, Thinker, with a 3B-parameter full-duplex speech model, Talker. While Thinker prepares a response, analyzes a video stream, or invokes external tools, Talker continues interacting with the user. Talker can simultaneously listen and speak, sustain the conversation with short backchannels, and react to interruptions with an 80 ms control step. This tandem architecture makes it possible to expand the assistant&amp;#x27;s intellectual capabilities without retraining the speech model. The system also supports voice cloning from an audio sample. To train Talker, we developed two large-scale data preparation pipelines: one for annotating natural dialogues and another for generating synthetic full-duplex dialogues with modeled backchannels and interruptions. To optimize dialogue dynamics, we developed a reinforcement learning method based on GRPO with frame-level reward assignment, which improves active listening accuracy and reduces interruption reaction time. INT8 quantization and streaming inference optimizations allow running Talker in real time on a single consumer RTX 3080 GPU with 10 GB of VRAM. On a Russian adaptation of Full-Duplex-Bench-v2, the system achieved an average score of 4.48 out of 5 per turn.&lt;/p&gt;
+&lt;h3&gt;Comments:&lt;/h3&gt;
+&lt;p&gt;Russian Omnimodal Full-Duplex: Technical Report. GitHub: https://github.com/ai-forever/russian-omni-duplex&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>[cs.SD] LLaDA3.0-Live: Listening, Speaking, and Delegating in Real-Time Full Duplex</title>
+    <author>
+      <name>Haoxing Chen</name>
+    </author>
+    <author>
+      <name>Kun Chen</name>
+    </author>
+    <author>
+      <name>Xueyi Chen</name>
+    </author>
+    <author>
+      <name>Zhiyu Cui</name>
+    </author>
+    <author>
+      <name>Jinjie Gu</name>
+    </author>
+    <author>
+      <name>Zhangxuan Gu</name>
+    </author>
+    <author>
+      <name>Yuge Huang</name>
+    </author>
+    <author>
+      <name>Yilei Jiang</name>
+    </author>
+    <author>
+      <name>Zhenzhong Lan</name>
+    </author>
+    <author>
+      <name>Hao Li</name>
+    </author>
+    <author>
+      <name>Jianguo Li</name>
+    </author>
+    <author>
+      <name>Yuke Li</name>
+    </author>
+    <author>
+      <name>Huabin Liu</name>
+    </author>
+    <author>
+      <name>Haoxuan Liu</name>
+    </author>
+    <author>
+      <name>Kaiyang Liu</name>
+    </author>
+    <author>
+      <name>Jian Liu</name>
+    </author>
+    <author>
+      <name>Lin Liu</name>
+    </author>
+    <author>
+      <name>Zihang Liu</name>
+    </author>
+    <author>
+      <name>Yuxuan Lou</name>
+    </author>
+    <author>
+      <name>Yuxin Ma</name>
+    </author>
+    <author>
+      <name>Guobin Ma</name>
+    </author>
+    <author>
+      <name>Xiusong Sun</name>
+    </author>
+    <author>
+      <name>Renhe Sun</name>
+    </author>
+    <author>
+      <name>Ye Tao</name>
+    </author>
+    <author>
+      <name>Qi Wang</name>
+    </author>
+    <author>
+      <name>Huanyu Wang</name>
+    </author>
+    <author>
+      <name>Weiqiang Wang</name>
+    </author>
+    <author>
+      <name>Lingxiao Wei</name>
+    </author>
+    <author>
+      <name>Jincenzi Wu</name>
+    </author>
+    <author>
+      <name>Rumeng Wu</name>
+    </author>
+    <author>
+      <name>Yipeng Xing</name>
+    </author>
+    <author>
+      <name>Chenyi Yan</name>
+    </author>
+    <author>
+      <name>Kai Yang</name>
+    </author>
+    <author>
+      <name>Yingtao Zhang</name>
+    </author>
+    <author>
+      <name>Zhihui Zhang</name>
+    </author>
+    <author>
+      <name>Yuan Zhou</name>
+    </author>
+    <author>
+      <name>Liwang Zhu</name>
+    </author>
+    <author>
+      <name>Pengcheng Zhu</name>
+    </author>
+    <category term="cs.SD" scheme="http://arxiv.org/schemas/atom" />
+    <id>https://arxiv.org/abs/2612.44721v4</id>
+    <link rel="alternate" type="text/html" href="https://arxiv.org/abs/2612.44721v4" />
+    <published>2026-12-28T12:01:03Z</published>
+    <updated>2026-12-31T03:28:00Z</updated>
+    <content type="html">&lt;h3&gt;Authors:&lt;/h3&gt;
+&lt;p&gt;Haoxing Chen et al.&lt;/p&gt;
+&lt;h3&gt;Abstract:&lt;/h3&gt;
+&lt;p&gt;We introduce LLaDA3.0-Live, an open-source full-duplex speech-to-speech model integrating a streaming audio encoder, a 7.9B mixture-of-experts language backbone Thinker (1.3B active), and an expressive streaming audio decoder (Talker). Designed for real-time interaction, it aligns perception, generation, and delegation along a unified causal timeline to handle pauses, backchannels, and interruptions. For advanced delegation such as search and computer-use agents, it decouples dialogue from background execution and information integration. To reduce latency, Thinker jointly optimizes autoregressive and block diffusion objectives in a shared backbone for self-speculative decoding, while Talker achieves ~10~ms first-frame latency with fine-grained control over prosody, emotion, dialects, and paralinguistics. LLaDA3.0-Live scores 94.3 on the Artificial Analysis Intelligence Index Conversational Dynamics benchmark (600~ms interruption and 990~ms resumption latencies) and 53 on Full-Duplex-Bench v3, while surpassing GPT-Realtime-2 in streaming speech synthesis quality.&lt;/p&gt;
+&lt;h3&gt;Comments:&lt;/h3&gt;
+&lt;p&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>[cs.CV] Improving Audio Grounding in Referring Audio-Visual Segmentation via Counterfactual Audio-Text Intervention</title>
+    <author>
+      <name>Jun-Chuan Chiew</name>
+    </author>
+    <author>
+      <name>Ching-Chun Huang</name>
+    </author>
+    <author>
+      <name>Chien-Yi Wang</name>
+    </author>
+    <author>
+      <name>Yi-Hsuan Tsai</name>
+    </author>
+    <author>
+      <name>Wei-Chen Chiu</name>
+    </author>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom" />
+    <id>https://arxiv.org/abs/2612.44220v1</id>
+    <link rel="alternate" type="text/html" href="https://arxiv.org/abs/2612.44220v1" />
+    <published>2026-12-28T04:19:10Z</published>
+    <updated>2026-12-28T04:19:10Z</updated>
+    <content type="html">&lt;h3&gt;Authors:&lt;/h3&gt;
+&lt;p&gt;Jun-Chuan Chiew et al.&lt;/p&gt;
+&lt;h3&gt;Abstract:&lt;/h3&gt;
+&lt;p&gt;Referring Audio-Visual Segmentation (Ref-AVS) aims to segment object described by natural-language expressions in audio-visual scenes. A central challenge is audio grounding: even when expressions require acoustic evidence (e.g., the loudest sounding object), models may ignore audio by simply exploiting spurious visual-text correlations. To mitigate shortcut learning in Ref-AVS, we propose CATI, a data-centric counterfactual augmentation pipeline that re-pairs acoustic states with matched expressions via Counterfactual Audio-Text Intervention with three functional stages: isolating sound sources, intervening on acoustic attributes (e.g., volume), and recombining them with matched expressions to form counterfactual training samples. This process is designed to reduce reliance on spurious visual-text shortcuts by generating intervention-inspired training samples. To learn from the intervened data without sacrificing performance on standard tasks, we propose MISA, an audio-video MLLM-based segmentation framework. MISA aligns acoustic representations with language instructions, ensuring sensitivity to subtle acoustic cues in counterfactual scenarios while preserving robust multimodal behavior. To diagnose modality reliance, we introduce C-Ref-AVSBench, which splits test expressions into Audio-Centric, AV-Grounded, and Visual-Centric subsets. Experiments show that CATI and MISA consistently improve Audio-Centric performance, indicating more reliable use of the audio modality. Because a counterfactual pair requires several concurrent separable sources, the gains concentrate in the categories where such scenes are common, without degrading the other subsets. Project page: https://kyoyachuan.github.io/CATI/.&lt;/p&gt;
+&lt;h3&gt;Comments:&lt;/h3&gt;
+&lt;p&gt;Published in Transactions on Machine Learning Research (TMLR), 12/2026&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>[cs.CL] Auditing Prosodic Faithfulness in Audio-LLM Speech Emotion Explanations</title>
+    <author>
+      <name>Hyunjung Byun</name>
+    </author>
+    <author>
+      <name>Gun Il Kim</name>
+    </author>
+    <author>
+      <name>Beakcheol Jang</name>
+    </author>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom" />
+    <id>https://arxiv.org/abs/2612.43503v1</id>
+    <link rel="alternate" type="text/html" href="https://arxiv.org/abs/2612.43503v1" />
+    <published>2026-12-27T12:24:29Z</published>
+    <updated>2026-12-27T12:24:29Z</updated>
+    <content type="html">&lt;h3&gt;Authors:&lt;/h3&gt;
+&lt;p&gt;Hyunjung Byun et al.&lt;/p&gt;
+&lt;h3&gt;Abstract:&lt;/h3&gt;
+&lt;p&gt;Audio Large Language Models (Audio-LLMs) increasingly explain their speech-emotion predictions by citing vocal delivery such as tone or pitch. A fluent prosodic rationale, however, does not guarantee that prosody drove the prediction. We find that, in the models we audit, hearing emotional delivery, responding when its pitch and energy are flattened, and reporting it are different things. Our matched audit compares text-only input, original audio, prosody-preserving resynthesis, and pitch- and energy-flattened resynthesis, with controls for resynthesis artifacts and label order. First, apparent reliance depends on these controls. Without them, all five main-audit models measured on CREMA-D appear to rely on pitch and energy. With them, only Kimi-Audio shows a reliable effect on both IEMOCAP and CREMA-D. Second, recognizing emotion in the voice does not imply responding to its pitch and energy. The Qwen models reach 0.78-0.92 same-text accuracy on RAVDESS yet barely respond to flattening. Third, explanations and measured sensitivity diverge in both directions. On 32-47% of utterances, the Qwen models cite vocal delivery where flattening barely changes their answer, while Kimi-Audio responds to flattening yet cites the voice in 3% of its explanations. Qwen2-Audio even cites intonation for audio whose pitch is flat. Across models, including three newer ones, citing the voice does not track the effect of flattening. These findings concern sensitivity to a pitch-and-energy intervention, not every prosodic cue. Explanations are claims to verify against matched interventions, not a record of the cues a model used.&lt;/p&gt;
+&lt;h3&gt;Comments:&lt;/h3&gt;
+&lt;p&gt;Accepted at AAAI-27. 9 pages + 9-page supplementary, 2 figures. Code: https://github.com/hjbyun25/prosodic-faithfulness-audit&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>[cs.LG] Learning Progressive Frame Compression in Speech Encoders</title>
+    <author>
+      <name>Hosein Mohebbi</name>
+    </author>
+    <author>
+      <name>Grzegorz Chrupała</name>
+    </author>
+    <author>
+      <name>Willem Zuidema</name>
+    </author>
+    <author>
+      <name>Ivan Titov</name>
+    </author>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom" />
+    <id>https://arxiv.org/abs/2612.43485v1</id>
+    <link rel="alternate" type="text/html" href="https://arxiv.org/abs/2612.43485v1" />
+    <published>2026-12-27T12:08:25Z</published>
+    <updated>2026-12-27T12:08:25Z</updated>
+    <content type="html">&lt;h3&gt;Authors:&lt;/h3&gt;
+&lt;p&gt;Hosein Mohebbi et al.&lt;/p&gt;
+&lt;h3&gt;Abstract:&lt;/h3&gt;
+&lt;p&gt;Speech encoders process long sequences of audio frames, making inference costly even for relatively small models. Neighbouring frames often carry redundant information, and as representations become contextualised across layers, even initially informative frames may become redundant. We investigate learned frame compression in pretrained speech encoders. We progressively shorten the sequence by either pruning individual frame representations or merging neighbouring ones. We train these decisions jointly with the downstream task using a sparsity objective and cumulative masking to exclude removed frames from subsequent layers. We evaluate multilingual speech recognition with Whisper-small and Qwen3-ASR and speech translation with Whisper-small. Both policies improve task performance and reduce latency relative to encoder depth reduction. Learned merging also consistently outperforms similarity-based merging on both tasks. Pruning achieves lower latency, while merging learns to compress earlier and generally preserves performance better at comparable sparsity. We also analyse which frames the models retain. Silence is compressed early. Surprisingly, consonant frames are removed more frequently than vowel frames, despite vowels typically exhibiting slower acoustic changes. This suggests that learned compression decisions reflect more than local acoustic redundancy.&lt;/p&gt;
+&lt;h3&gt;Comments:&lt;/h3&gt;
+&lt;p&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>[eess.AS] StreamFlowTSE: Flow-Based Streaming Target Speaker Extraction with Role-Aware History Conditioning</title>
+    <author>
+      <name>Jinming Zhang</name>
+    </author>
+    <author>
+      <name>Wei Rao</name>
+    </author>
+    <author>
+      <name>Eng Siong Chng</name>
+    </author>
+    <author>
+      <name>Haizhou Li</name>
+    </author>
+    <category term="eess.AS" scheme="http://arxiv.org/schemas/atom" />
+    <id>https://arxiv.org/abs/2612.42954v1</id>
+    <link rel="alternate" type="text/html" href="https://arxiv.org/abs/2612.42954v1" />
+    <published>2026-12-26T17:47:08Z</published>
+    <updated>2026-12-26T17:47:08Z</updated>
+    <content type="html">&lt;h3&gt;Authors:&lt;/h3&gt;
+&lt;p&gt;Jinming Zhang et al.&lt;/p&gt;
+&lt;h3&gt;Abstract:&lt;/h3&gt;
+&lt;p&gt;Streaming target speaker extraction (TSE) isolates an enrolled speaker causally from overlapping speech and background noise. While generative models improve perceptual quality over discriminative extractors, existing streaming codec language models often degrade in intelligibility and recognition accuracy on short chunks, whereas flow-based extractors remain limited to offline processing. We propose StreamFlowTSE, a streaming rectified-flow framework that directly refines buffered complex mixture chunks into target speech. To sustain acoustic continuity and speaker consistency across chunk boundaries, StreamFlowTSE conditions on bounded causal histories and introduces a role-aware identity adaptation module that dynamically refines speaker conditioning using past extracted speech and the remaining mixture residual. A two-stage training strategy bridges the gap between clean training context and imperfect streaming histories while aligning perceptual quality, fidelity, and speaker identity. Experiments on clean and noisy Libri2Mix across chunk latencies from 64 to 1,024 ms, as well as zero-shot out-of-domain VCTK2Mix, show that StreamFlowTSE consistently outperforms chunk-matched streaming baselines in waveform fidelity, perceptual quality, and recognition while maintaining strong intelligibility and speaker consistency and running faster than real time.&lt;/p&gt;
+&lt;h3&gt;Comments:&lt;/h3&gt;
+&lt;p&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>[eess.AS] SpeechScript: Text-to-Speech as Program Generation</title>
+    <author>
+      <name>Zhisheng Zheng</name>
+    </author>
+    <author>
+      <name>Yi-Jen Shih</name>
+    </author>
+    <author>
+      <name>Puyuan Peng</name>
+    </author>
+    <author>
+      <name>Haohe Liu</name>
+    </author>
+    <author>
+      <name>Abdelrahman Mohamed</name>
+    </author>
+    <author>
+      <name>David Harwath</name>
+    </author>
+    <category term="eess.AS" scheme="http://arxiv.org/schemas/atom" />
+    <id>https://arxiv.org/abs/2612.42632v1</id>
+    <link rel="alternate" type="text/html" href="https://arxiv.org/abs/2612.42632v1" />
+    <published>2026-12-26T08:16:07Z</published>
+    <updated>2026-12-26T08:16:07Z</updated>
+    <content type="html">&lt;h3&gt;Authors:&lt;/h3&gt;
+&lt;p&gt;Zhisheng Zheng et al.&lt;/p&gt;
+&lt;h3&gt;Abstract:&lt;/h3&gt;
+&lt;p&gt;We present SpeechScript, which casts text-to-speech synthesis as program generation. Our approach separates the acoustic properties that a language model must predict from those that a synthesizer can compute. Using only its original vocabulary, a 0.8B-parameter text-only language model writes a human-readable program with interpretable acoustic controls. The model first plans the timing and pitch of the entire utterance, then specifies source levels and formant frequencies for each phone. A differentiable source-filter renderer with about 1M learned parameters derives the harmonic structure of voiced speech from these controls and synthesizes the waveform. Users can directly edit any control, from pause durations to vowel formants, and re-render speech without rerunning the language model. We fit programs to recordings by backpropagating through the renderer and fine-tune the language model on the resulting transcript-program pairs. On the LJSpeech test set, SpeechScript achieves a word error rate of 1.34%, compared with 2.47% for FS-TTS and 5.22% for VoiceCraft. It also matches or exceeds both baselines in speaker similarity and predicted naturalness.&lt;/p&gt;
+&lt;h3&gt;Comments:&lt;/h3&gt;
+&lt;p&gt;Our project page is available at https://zhishengzheng.com/speechscript&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>[cs.SD] LTX2.5-SVS: Toward Streaming Joint Singing and Video Generation</title>
+    <author>
+      <name>Gaobin Yang</name>
+    </author>
+    <author>
+      <name>YingJie Sun</name>
+    </author>
+    <author>
+      <name>Zhihao Lai</name>
+    </author>
+    <category term="cs.SD" scheme="http://arxiv.org/schemas/atom" />
+    <id>https://arxiv.org/abs/2612.42539v1</id>
+    <link rel="alternate" type="text/html" href="https://arxiv.org/abs/2612.42539v1" />
+    <published>2026-12-26T05:04:04Z</published>
+    <updated>2026-12-26T05:04:04Z</updated>
+    <content type="html">&lt;h3&gt;Authors:&lt;/h3&gt;
+&lt;p&gt;Gaobin Yang et al.&lt;/p&gt;
+&lt;h3&gt;Abstract:&lt;/h3&gt;
+&lt;p&gt;We present LTX2.5-SVS, to our knowledge the first model that jointly generates singing voice and video, and does so as a streaming generator. Our system is built from a bidirectional 22B audio-video diffusion foundation through a three-stage pipeline: (1) singing-voice synthesis (SVS) capability training on the bidirectional foundation, injecting lyric, melody, and singer-timbre conditioning; (2) block-causal adaptation, which converts the bidirectional model into a dual-stream, block-causal generator trained by teacher forcing with closed-loop error recycling; and (3) distribution-matching distillation (DMD) with self-forcing that compresses the block-causal generator to few denoising steps per block while preserving singing-driven lip sync. Trained on short (~5 s) clips, the block-causal generator produces minute- level audio-video, several times its training horizon, in a single autoregressive rollout. We evaluate the generated singing voice and video separately.&lt;/p&gt;
+&lt;h3&gt;Comments:&lt;/h3&gt;
+&lt;p&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>[cs.SD] LongSpeak: Mitigating Error Accumulation in Continuous Autoregressive Models for Long-Form TTS</title>
+    <author>
+      <name>Yiqing Lu</name>
+    </author>
+    <author>
+      <name>Jiaxin Li</name>
+    </author>
+    <author>
+      <name>Chen Ye</name>
+    </author>
+    <author>
+      <name>Ziqi Liang</name>
+    </author>
+    <author>
+      <name>Tao Zhang</name>
+    </author>
+    <author>
+      <name>Jinyan Chen</name>
+    </author>
+    <author>
+      <name>Guanjun Jiang</name>
+    </author>
+    <category term="cs.SD" scheme="http://arxiv.org/schemas/atom" />
+    <id>https://arxiv.org/abs/2612.42061v1</id>
+    <link rel="alternate" type="text/html" href="https://arxiv.org/abs/2612.42061v1" />
+    <published>2026-12-25T11:35:47Z</published>
+    <updated>2026-12-25T11:35:47Z</updated>
+    <content type="html">&lt;h3&gt;Authors:&lt;/h3&gt;
+&lt;p&gt;Yiqing Lu et al.&lt;/p&gt;
+&lt;h3&gt;Abstract:&lt;/h3&gt;
+&lt;p&gt;Continuous autoregressive models have shown strong performance in speech synthesis, yet maintaining reading accuracy and speaker consistency over long generations remains challenging. We investigate two mechanisms of error accumulation. Text delivery can progressively outpace speech, while acoustic deviations can propagate as the model repeatedly conditions on its own speech. We present LongSpeak, a continuous autoregressive model for long-form zero-shot text-to-speech. Adaptive Interleaving allows the model to request text at its own speaking pace. On-Policy Continuation Training decouples history generation from continuation supervision, allowing the model to generate a variable-length acoustic history while retaining a fixed, recorded continuation from the same speaker. Our analysis shows that, under a shared supervision target, the flow-matching objective implicitly penalizes disagreement between predictions across generated histories. In controlled replays with ten unseen speakers, on-policy training reduces this disagreement by 78.9%, even after the generated history leaves the decoder&amp;#x27;s local context. We introduce Long-VoiceClone-ZH, a benchmark comprising 750 Mandarin text-prompt pairs. Across these pairs, on-policy training reduces the number of generations reaching the per-block duration limit from 154 to one. LongSpeak and VoxCPM2 achieve comparable character error rates (7.29% and 7.57%), while LongSpeak exhibits a 79% smaller decline in speaker embedding similarity.&lt;/p&gt;
+&lt;h3&gt;Comments:&lt;/h3&gt;
+&lt;p&gt;17 pages, 5 figures. Audio samples, interactive comparisons, and benchmark index are available at https://glue-yqlu.github.io/LongSpeakDemo/&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>[eess.AS] Chronicle: A Unified Data, Post-Training, and Evaluation Framework for Real-Time Dual-Brain Voice Agents</title>
+    <author>
+      <name>Yangzhuo Li</name>
+    </author>
+    <author>
+      <name>Yifu Chen</name>
+    </author>
+    <author>
+      <name>Shengpeng Ji</name>
+    </author>
+    <author>
+      <name>Shangyue Jia</name>
+    </author>
+    <author>
+      <name>Hongchen Pan</name>
+    </author>
+    <author>
+      <name>Changhao Pan</name>
+    </author>
+    <author>
+      <name>Jingyu Lu</name>
+    </author>
+    <author>
+      <name>Tianle Liang</name>
+    </author>
+    <author>
+      <name>Haorong Ying</name>
+    </author>
+    <author>
+      <name>Wenrui Liu</name>
+    </author>
+    <author>
+      <name>Sitong Cheng</name>
+    </author>
+    <author>
+      <name>Fei Liu</name>
+    </author>
+    <author>
+      <name>Zhou Zhao</name>
+    </author>
+    <author>
+      <name>Liumeng Xue</name>
+    </author>
+    <author>
+      <name>Lin Li</name>
+    </author>
+    <author>
+      <name>Qingyang Hong</name>
+    </author>
+    <category term="eess.AS" scheme="http://arxiv.org/schemas/atom" />
+    <id>https://arxiv.org/abs/2612.41890v2</id>
+    <link rel="alternate" type="text/html" href="https://arxiv.org/abs/2612.41890v2" />
+    <published>2026-12-25T07:40:15Z</published>
+    <updated>2026-12-29T08:09:24Z</updated>
+    <content type="html">&lt;h3&gt;Authors:&lt;/h3&gt;
+&lt;p&gt;Yangzhuo Li et al.&lt;/p&gt;
+&lt;h3&gt;Abstract:&lt;/h3&gt;
+&lt;p&gt;We introduce Chronicle and WavAgentBench, a unified data synthesis, post-training, and evaluation framework for voice agents that coordinate a real-time full-duplex front-brain with an asynchronous generalist back-brain. WavAgentBench comprises 1,007 live sandbox instances (749 single-turn snapshots and 258 end-to-end tasks) across code and generalist domains; through a harness-agnostic design, it enables decoupled evaluation of standalone front-brains, single-harness cross-model generalization, and full system performance across direct chat, local tool use, and asynchronous delegation. For data construction, we build a live-execution closed-loop collection pipeline that decouples offline user behavior specifications encoding task constraints, knowledge boundaries, and dependency-gated nodes from an online agentic user simulator equipped with read-only environment perception, asynchronous timing decisions, and first-person appraisal to generate real-time spoken instructions in live sandboxes, while further exploring a node-free simulated back-brain for low-resource training. We also explore a multi-stage post-training pipeline spanning mixed SFT and online RL, combining Predicate Graph process rewards with Sibling Branching counterfactual replay to address sparse terminal credit assignment, node-criticality differentiation, and fatal delegation error attribution across heterogeneous harnesses. Post-trained models substantially outperform their base models and match frontier closed-source realtime voice models on WavAgentBench while preserving foundational spoken and full-duplex capabilities. Finally, we conduct systematic attribution analyses over trajectory synthesis paradigms, role pools, SFT data composition, harness protocols, and RL mechanisms, and open-source the complete framework, benchmark, data, and model weights.&lt;/p&gt;
+&lt;h3&gt;Comments:&lt;/h3&gt;
+&lt;p&gt;The release is available at https://github.com/NARUTO-2024/Chronicle. The Research Project is available at https://naruto-2024.github.io/chronicle.github.io/&lt;/p&gt;</content>
+  </entry>
+  <code-available-feed:processed>
+    <code-available-feed:article url="https://arxiv.org/abs/2612.33900v3" published="2026-12-21T03:08:19Z" updated="2026-12-28T05:51:57Z" repo_found_in="pdf" repo_urls="https://audio-editing-challenge.github.io/;https://huggingface.co/datasets/BoJack/MMAE" />
+    <code-available-feed:article url="https://arxiv.org/abs/2612.36607v2" published="2026-12-22T09:16:02Z" updated="2026-12-27T18:05:59Z" repo_found_in="comment" repo_urls="https://github.com/Skywalker-yqz/Skydive-Neo;https://huggingface.co/Skywalker0410/Skydive-Neo;https://skywalker-yqz.github.io/Skydive-Neo/" />
+    <code-available-feed:article url="https://arxiv.org/abs/2612.37240v2" published="2026-12-22T15:08:19Z" updated="2026-12-26T08:54:40Z" repo_found_in="comment" repo_urls="https://github.com/studio-dots-ai/dots.scribe;https://huggingface.co/collections/dots-studio/dotsscribe;https://studio-dots-ai.github.io/dots.scribe" />
+    <code-available-feed:article url="https://arxiv.org/abs/2612.38166v2" published="2026-12-23T02:05:01Z" updated="2026-12-30T04:33:11Z" repo_found_in="" repo_urls="" />
+    <code-available-feed:article url="https://arxiv.org/abs/2612.38755v2" published="2026-12-23T10:04:55Z" updated="2026-12-28T09:14:54Z" repo_found_in="pdf" repo_urls="https://11jo17e.github.io/RillTTS-demo-page/;https://github.com/HojoAI/Hojo-TTS-Light;https://github.com/OpenMOSS/MOSS-TTS-Nano;https://huggingface.co/Edge0/;https://huggingface.co/Edge0/Audio8-TTS-Preview-0.1b" />
+    <code-available-feed:article url="https://arxiv.org/abs/2612.40640v2" published="2026-12-24T09:12:56Z" updated="2026-12-30T04:50:50Z" repo_found_in="" repo_urls="" />
+    <code-available-feed:article url="https://arxiv.org/abs/2612.41603v1" published="2026-12-25T00:00:25Z" updated="2026-12-25T00:00:25Z" repo_found_in="" repo_urls="" />
+    <code-available-feed:article url="https://arxiv.org/abs/2612.41698v1" published="2026-12-25T03:16:39Z" updated="2026-12-25T03:16:39Z" repo_found_in="" repo_urls="" />
+    <code-available-feed:article url="https://arxiv.org/abs/2612.41890v1" published="2026-12-25T07:40:15Z" updated="2026-12-25T07:40:15Z" repo_found_in="comment" repo_urls="https://github.com/NARUTO-2024/Chronicle;https://naruto-2024.github.io/chronicle.github.io/" />
+    <code-available-feed:article url="https://arxiv.org/abs/2612.41890v2" published="2026-12-25T07:40:15Z" updated="2026-12-29T08:09:24Z" repo_found_in="comment" repo_urls="https://github.com/NARUTO-2024/Chronicle;https://naruto-2024.github.io/chronicle.github.io/" />
+    <code-available-feed:article url="https://arxiv.org/abs/2612.41938v1" published="2026-12-25T08:31:41Z" updated="2026-12-25T08:31:41Z" repo_found_in="" repo_urls="" />
+    <code-available-feed:article url="https://arxiv.org/abs/2612.41971v1" published="2026-12-25T09:05:33Z" updated="2026-12-25T09:05:33Z" repo_found_in="" repo_urls="" />
+    <code-available-feed:article url="https://arxiv.org/abs/2612.42061v1" published="2026-12-25T11:35:47Z" updated="2026-12-25T11:35:47Z" repo_found_in="comment" repo_urls="https://glue-yqlu.github.io/LongSpeakDemo/" />
+    <code-available-feed:article url="https://arxiv.org/abs/2612.42539v1" published="2026-12-26T05:04:04Z" updated="2026-12-26T05:04:04Z" repo_found_in="pdf" repo_urls="https://liyunlongaaa.github.io/ltx2-svs-demo" />
+    <code-available-feed:article url="https://arxiv.org/abs/2612.42632v1" published="2026-12-26T08:16:07Z" updated="2026-12-26T08:16:07Z" repo_found_in="comment" repo_urls="https://zhishengzheng.com/speechscript" />
+    <code-available-feed:article url="https://arxiv.org/abs/2612.42954v1" published="2026-12-26T17:47:08Z" updated="2026-12-26T17:47:08Z" repo_found_in="pdf" repo_urls="https://huggingface.co/Qwen/Qwen3-;https://huggingface.co/Qwen/Qwen3-ASR-1.7B;https://huggingface.co/W;https://huggingface.co/Wespeaker/wespeaker-ecapa-tdnn512-LM;https://huggingface.co/Wespeaker/wespeaker-voxceleb-resnet221-LM;https://huggingface.co/microsoft/wavlm-;https://huggingface.co/microsoft/wavlm-base-plus-sv;https://jinming00.github.io/StreamFlowTSE/" />
+    <code-available-feed:article url="https://arxiv.org/abs/2612.43485v1" published="2026-12-27T12:08:25Z" updated="2026-12-27T12:08:25Z" repo_found_in="pdf" repo_urls="https://github.com/;https://github.com/hmohebbi/progressive_frame_compression" />
+    <code-available-feed:article url="https://arxiv.org/abs/2612.43503v1" published="2026-12-27T12:24:29Z" updated="2026-12-27T12:24:29Z" repo_found_in="comment" repo_urls="https://github.com/hjbyun25/prosodic-faithfulness-audit" />
+    <code-available-feed:article url="https://arxiv.org/abs/2612.43749v1" published="2026-12-27T16:20:49Z" updated="2026-12-27T16:20:49Z" repo_found_in="" repo_urls="" />
+    <code-available-feed:article url="https://arxiv.org/abs/2612.44109v1" published="2026-12-28T02:09:59Z" updated="2026-12-28T02:09:59Z" repo_found_in="" repo_urls="" />
+    <code-available-feed:article url="https://arxiv.org/abs/2612.44220v1" published="2026-12-28T04:19:10Z" updated="2026-12-28T04:19:10Z" repo_found_in="abstract" repo_urls="https://kyoyachuan.github.io/CATI/" />
+    <code-available-feed:article url="https://arxiv.org/abs/2612.44721v1" published="2026-12-28T12:01:03Z" updated="2026-12-28T12:01:03Z" repo_found_in="pdf" repo_urls="https://github.com/inclusionAI/LLaDA3.0-Live;https://huggingface.co/inclusionAI/LLaDA3.0-Live" />
+    <code-available-feed:article url="https://arxiv.org/abs/2612.44721v2" published="2026-12-28T12:01:03Z" updated="2026-12-29T07:54:31Z" repo_found_in="pdf" repo_urls="https://github.com/inclusionAI/LLaDA3.0-Live;https://huggingface.co/inclusionAI/LLaDA3.0-Live" />
+    <code-available-feed:article url="https://arxiv.org/abs/2612.44721v3" published="2026-12-28T12:01:03Z" updated="2026-12-30T03:54:05Z" repo_found_in="pdf" repo_urls="https://github.com/inclusionAI/LLaDA3.0-Live;https://huggingface.co/inclusionAI/LLaDA3.0-Live" />
+    <code-available-feed:article url="https://arxiv.org/abs/2612.44721v4" published="2026-12-28T12:01:03Z" updated="2026-12-31T03:28:00Z" repo_found_in="pdf" repo_urls="https://github.com/inclusionAI/LLaDA3.0-Live;https://huggingface.co/inclusionAI/LLaDA3.0-Live" />
+    <code-available-feed:article url="https://arxiv.org/abs/2612.44976v1" published="2026-12-28T15:02:41Z" updated="2026-12-28T15:02:41Z" repo_found_in="" repo_urls="" />
+    <code-available-feed:article url="https://arxiv.org/abs/2612.45150v1" published="2026-12-28T16:59:53Z" updated="2026-12-28T16:59:53Z" repo_found_in="" repo_urls="" />
+    <code-available-feed:article url="https://arxiv.org/abs/2612.45296v1" published="2026-12-28T18:17:57Z" updated="2026-12-28T18:17:57Z" repo_found_in="comment" repo_urls="https://github.com/ai-forever/russian-omni-duplex" />
+    <code-available-feed:article url="https://arxiv.org/abs/2612.45736v1" published="2026-12-29T01:15:30Z" updated="2026-12-29T01:15:30Z" repo_found_in="comment" repo_urls="https://ablingss.github.io/TideSvc-Demo/;https://github.com/ABLingss/TideSvc" />
+    <code-available-feed:article url="https://arxiv.org/abs/2612.45974v1" published="2026-12-29T05:43:28Z" updated="2026-12-29T05:43:28Z" repo_found_in="comment" repo_urls="https://flow-pntse.github.io/" />
+    <code-available-feed:article url="https://arxiv.org/abs/2612.46181v1" published="2026-12-29T08:22:30Z" updated="2026-12-29T08:22:30Z" repo_found_in="" repo_urls="" />
+    <code-available-feed:article url="https://arxiv.org/abs/2612.46332v1" published="2026-12-29T10:14:04Z" updated="2026-12-29T10:14:04Z" repo_found_in="" repo_urls="" />
+    <code-available-feed:article url="https://arxiv.org/abs/2612.46938v1" published="2026-12-29T16:55:36Z" updated="2026-12-29T16:55:36Z" repo_found_in="" repo_urls="" />
+    <code-available-feed:article url="https://arxiv.org/abs/2612.47179v1" published="2026-12-29T18:57:01Z" updated="2026-12-29T18:57:01Z" repo_found_in="" repo_urls="" />
+    <code-available-feed:article url="https://arxiv.org/abs/2612.47419v1" published="2026-12-29T22:21:24Z" updated="2026-12-29T22:21:24Z" repo_found_in="pdf" repo_urls="https://ykarabatis.github.io/evspeech/" />
+    <code-available-feed:article url="https://arxiv.org/abs/2612.47640v1" published="2026-12-30T03:06:35Z" updated="2026-12-30T03:06:35Z" repo_found_in="" repo_urls="" />
+    <code-available-feed:article url="https://arxiv.org/abs/2612.47688v1" published="2026-12-30T03:48:55Z" updated="2026-12-30T03:48:55Z" repo_found_in="comment" repo_urls="https://github.com/ZeitReisendeKairot/VocAxis_public" />
+    <code-available-feed:article url="https://arxiv.org/abs/2612.48071v1" published="2026-12-30T09:21:44Z" updated="2026-12-30T09:21:44Z" repo_found_in="pdf" repo_urls="https://github.com/wenet-e2e/;https://github.com/wenet-e2e/wenet/tree/main/examples/wenetspeech/whisper" />
+    <code-available-feed:article url="https://arxiv.org/abs/2612.48325v1" published="2026-12-30T12:09:42Z" updated="2026-12-30T12:09:42Z" repo_found_in="" repo_urls="" />
+    <code-available-feed:article url="https://arxiv.org/abs/2612.48515v1" published="2026-12-30T14:18:34Z" updated="2026-12-30T14:18:34Z" repo_found_in="pdf" repo_urls="https://github.com/inclusionAI/GroovaMusic;https://huggingface.co/inclusionAI/GroovaMusic" />
+    <code-available-feed:article url="https://arxiv.org/abs/2612.48807v1" published="2026-12-30T16:37:10Z" updated="2026-12-30T16:37:10Z" repo_found_in="pdf" repo_urls="https://huggingface.co/JasonShuXin/DuplexLoop" />
+    <code-available-feed:article url="https://arxiv.org/abs/2612.49166v1" published="2026-12-30T14:27:16Z" updated="2026-12-30T14:27:16Z" repo_found_in="comment" repo_urls="https://doi.org/10.5281/zenodo.25626424;https://github.com/q-tomono-lab/MFAD" />
+    <code-available-feed:article url="https://arxiv.org/abs/2612.49265v1" published="2026-12-30T19:44:30Z" updated="2026-12-30T19:44:30Z" repo_found_in="pdf" repo_urls="https://github.com/cnbeining/code-vad" />
+    <code-available-feed:article url="https://arxiv.org/abs/2612.49410v1" published="2026-12-30T22:11:04Z" updated="2026-12-30T22:11:04Z" repo_found_in="pdf" repo_urls="https://github.com/ceva-ip/DPDFNet;https://github.com/chenzhuo1011/libri;https://github.com/chenzhuo1011/libri_css;https://github.com/ufal/SimulStreaming" />
+    <code-available-feed:article url="https://arxiv.org/abs/2612.49429v1" published="2026-12-30T22:30:42Z" updated="2026-12-30T22:30:42Z" repo_found_in="comment" repo_urls="https://doi.org/10.5281/zenodo.25811902;https://huggingface.co/datasets/datatab/serbian-parliament-2013-2022-aligned" />
+    <code-available-feed:article url="https://arxiv.org/abs/2612.49651v1" published="2026-12-31T03:02:44Z" updated="2026-12-31T03:02:44Z" repo_found_in="pdf" repo_urls="https://huggingface.co/jaskiratsudan/repkd-xlsr1b-students" />
+    <code-available-feed:article url="https://arxiv.org/abs/2612.49693v1" published="2026-12-31T03:37:29Z" updated="2026-12-31T03:37:29Z" repo_found_in="" repo_urls="" />
+    <code-available-feed:article url="https://arxiv.org/abs/2612.49848v1" published="2026-12-31T05:53:53Z" updated="2026-12-31T05:53:53Z" repo_found_in="" repo_urls="" />
+    <code-available-feed:article url="https://arxiv.org/abs/2612.49881v1" published="2026-12-31T06:22:52Z" updated="2026-12-31T06:22:52Z" repo_found_in="comment" repo_urls="https://github.com/fanshengzhe97/midmotion" />
+    <code-available-feed:article url="https://arxiv.org/abs/2612.50110v1" published="2026-12-31T09:19:10Z" updated="2026-12-31T09:19:10Z" repo_found_in="abstract" repo_urls="https://github.com/RoyZYWei/FD-ToolBench" />
+    <code-available-feed:article url="https://arxiv.org/abs/2612.50528v1" published="2026-12-31T14:01:18Z" updated="2026-12-31T14:01:18Z" repo_found_in="" repo_urls="" />
+    <code-available-feed:article url="https://arxiv.org/abs/2612.50561v1" published="2026-12-30T14:40:12Z" updated="2026-12-30T14:40:12Z" repo_found_in="comment" repo_urls="https://github.com/p14jeffwest/sori-metrics" />
+    <code-available-feed:article url="https://arxiv.org/abs/2612.50604v1" published="2026-12-31T14:38:30Z" updated="2026-12-31T14:38:30Z" repo_found_in="" repo_urls="" />
+    <code-available-feed:article url="https://arxiv.org/abs/2612.50915v1" published="2026-12-31T17:08:07Z" updated="2026-12-31T17:08:07Z" repo_found_in="pdf" repo_urls="https://github.com/facebookresearch/VAR-LAM;https://github.com/facebookresearch/var-lam" />
+  </code-available-feed:processed>
+</feed>
